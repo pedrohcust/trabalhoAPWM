@@ -1,0 +1,259 @@
+/*
+----- Limpei as formatações -----
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+/*
+----- Estilizando o header 1-----
+*/
+#header1{
+    background-color:#fff;
+    padding: 15px;
+    text-align:left;
+    color: black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    margin-left: 10px;
+    
+    
+}
+/*
+----- Estilizando o header 2-----
+*/
+#header2{
+    background-color:#fff;
+    text-align: left;
+    color: black;
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: smaller;
+    margin-left: 12px;
+    margin-top: -30px;
+    
+}
+
+/*
+----- Estilizando o header 3-----
+*/
+#header3{
+    background-color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 70px;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+
+/*
+----- Formatando a imagem de apresentação do dono do portfólio-----
+*/
+.img-perfil{
+    background-color:#fff;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display:block; 
+    
+}
+
+/*Tentei trazer responsividade para a imagem*/
+.img-perfil{
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 15px;
+    margin-left: 15px;
+}
+
+/*
+----- Formatando as imagens profissionais-----
+*/
+.img-vscode{
+    background-color:#fff;
+    width: 350px;
+    position: absolute;
+    top: 37%;
+    left: 80%;
+    
+}
+.img-htmlcss{
+    background-color:#fff;
+    width: 450px;
+    position: absolute;
+    top: 38%;
+    left: 55%;  
+    
+}
+
+.img-git{
+    background-color:#fff;
+    width: 350px;
+    position: absolute;
+    top: 39%;
+    left: 35%;  
+    
+}
+/*Tentei trazer responsividade para as imagens*/
+.img-vscode, .img-htmlcss, .img-git{
+    background-color: #fff;
+    max-width: 100%;
+    height: auto;
+    margin: 20x 0;
+}
+
+.apps{
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    
+}
+
+
+
+/*
+----- Formatação do menu, quis suavizar a interação com o usuário-----
+*/
+#menu {
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    gap: 10px;
+    padding: 30px;
+    margin-left: 35%;
+}
+
+#menu {
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#menu a {
+    display: block;
+    padding: 15px 25px;
+    background-color:#6E6E6E;
+    color:#fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 14px 6px rgba(0, 0, 0, 0.1);
+}
+
+#menu a:hover {
+    background-color:#BAFF39;
+    color: #6E6E6E;
+    transform: translateY(-10px);
+    box-shadow: 10px 6px 12px rgba(0, 0, 0, 0.6);
+}
+
+/*
+----- Formatação dos parágrafos-----
+*/
+p{
+    background-color: #6E6E6E;
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    padding: 10px;
+    text-align: center;
+    line-height: 2.0;
+}
+
+/*Interação e estilização dos links do portfólio*/
+.portfolio-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.portfolio-link {
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.portfolio-link a {
+    display: block;
+    padding: 15px 25px;
+    background-color:#6E6E6E;
+    color:#fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 14px 6px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+.portfolio-link a:hover {
+    background-color:#BAFF39;
+    color: #6E6E6E;
+    transform: translateY(-22px);
+    box-shadow: 10px 6px 12px rgba(0, 0, 0, 0.6);
+}
+
+/*Estilização e formatação dos containers para mensagem de contato*/
+.container-mensagem {
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+        
+.container-inputs {
+     margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+        
+input:focus, textarea:focus {
+    outline:#6E6E6E;
+    border-color: #BAFF39;    
+    border-style: groove;
+    box-shadow: 0 0 0 10px rgba(141, 140, 140, 0.3);
+}
+        
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+        
+button {
+    width: 100%;
+    padding: 15px;
+    background: #6E6E6E;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+        
+button:hover {
+    background: #BAFF39;
+    color: #6E6E6E;
+}
